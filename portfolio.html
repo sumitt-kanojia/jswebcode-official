@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore JSWEBCODE's portfolio of professional websites, e-commerce stores, and digital marketing projects delivered for clients." />
+    <title>Our Portfolio | JSWEBCODE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+   <!-- ========== STICKY NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="images/logo.jpeg" alt="JSWEBCODE Logo" class="brand-logo">
+            <span class="brand-text">JS<span>WEB</span>CODE</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <i class="bi bi-list fs-3"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <!-- Services Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                        href="#"
+                        id="servicesDropdown"
+                        role="button"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Services
+                    </a>
+
+                    <ul class="dropdown-menu shadow border-0">
+                        <li>
+                            <a class="dropdown-item" href="services.html">
+                                <i class="bi bi-code-slash me-2"></i>
+                                Website Development
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="services.html">
+                                <i class="bi bi-search me-2"></i>
+                                SEO Optimization
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="services.html">
+                                <i class="bi bi-megaphone-fill me-2"></i>
+                                Digital Marketing
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="services.html">
+                                <i class="bi bi-google me-2"></i>
+                                Google Ads
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <a href="get-quote.html" class="btn btn-primary-custom">
+                <i class="bi bi-chat-dots-fill me-1"></i>
+                Get Quote
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="page-header">
+        <div class="container page-header-content">
+            <h1>Our Portfolio</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">Portfolio</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO INTRO ========== -->
+    <section>
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Projects We've Delivered With Pride</h2>
+                <p class="section-description">A selection of websites, online stores, and digital projects we've built for clients across different industries.</p>
+            </div>
+
+            <!-- Filter buttons -->
+            <div class="portfolio-filter">
+                <button class="active" data-filter="all">All Projects</button>
+                <button data-filter="web">Web Design</button>
+                <button data-filter="ecommerce">E-Commerce</button>
+                <button data-filter="corporate">Corporate</button>
+                <button data-filter="other">Other</button>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="web"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+01'" /><div class="portfolio-overlay"><span>Web Design</span><h5>Business Consulting Website</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="ecommerce"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+02'" /><div class="portfolio-overlay"><span>E-Commerce</span><h5>Online Fashion Store</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="web"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+03'" /><div class="portfolio-overlay"><span>Real Estate</span><h5>Property Listing Portal</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="other"><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+04'" /><div class="portfolio-overlay"><span>Restaurant</span><h5>Modern Restaurant Site</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="web"><img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+05'" /><div class="portfolio-overlay"><span>Education</span><h5>Learning Platform</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="corporate"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+06'" /><div class="portfolio-overlay"><span>Corporate</span><h5>Corporate Brand Website</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="ecommerce"><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+07'" /><div class="portfolio-overlay"><span>E-Commerce</span><h5>Beauty Products Store</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="corporate"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+08'" /><div class="portfolio-overlay"><span>Corporate</span><h5>Financial Services Firm</h5></div></div></div>
+                <div class="col-md-6 col-lg-4"><div class="portfolio-item portfolio-item-lg" data-category="other"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80" alt="Project" onerror="this.src='https://placehold.co/600x400/0B1F3A/FFC107?text=Project+09'" /><div class="portfolio-overlay"><span>Food & Beverage</span><h5>Organic Food Brand Site</h5></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Want Your Project in Our Portfolio?</h2>
+                <p>Let's create something amazing together. Share your idea with us and we'll bring it to life.</p>
+                <a href="get-quote.html" class="btn btn-secondary-custom"><i class="bi bi-rocket-takeoff-fill me-2"></i> Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 footer-brand">
+                    <img src="images/logo.png" alt="JSWEBCODE Logo" onerror="this.style.display='none'" />
+                    <h5>JSWEBCODE</h5>
+                    <p>A professional web design and digital marketing agency helping businesses grow online with modern, fast, and SEO-ready websites.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-instagram"></i></a><a href="#"><i class="bi bi-twitter-x"></i></a><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Our Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Website Design</a></li><li><a href="services.html">Web Development</a></li><li><a href="services.html">SEO Optimization</a></li><li><a href="services.html">Digital Marketing</a></li><li><a href="services.html">Website Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Get In Touch</h5>
+                    <ul class="footer-contact list-unstyled">
+                        <li><i class="bi bi-telephone-fill"></i><div><a href="tel:8264527449">+91 82645 27449</a><br /><a href="tel:7814310296">+91 78143 10296</a></div></li>
+                        <li><i class="bi bi-envelope-fill"></i><a href="mailto:jswebcode.official@gmail.com">jswebcode.official@gmail.com</a></li>
+                        <li><i class="bi bi-clock-fill"></i><span>Mon - Sat: 9:00 AM - 7:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; <span id="currentYear"></span> <a href="index.html">JSWEBCODE</a>. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
